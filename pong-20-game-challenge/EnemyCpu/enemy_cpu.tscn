@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://wcopdw1nhhrc"]
+
+[ext_resource type="Script" uid="uid://clcy0lv0xto76" path="res://EnemyCpu/enemy_cpu.gd" id="1_rafae"]
+[ext_resource type="Texture2D" uid="uid://cb2hkibfn55w6" path="res://assets/AngryCube.png" id="2_gcttg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qe256"]
+size = Vector2(129, 129)
+
+[node name="EnemyCpu" type="CharacterBody2D" unique_id=1122525987]
+script = ExtResource("1_rafae")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2107584609]
+scale = Vector2(0.32, 0.344086)
+texture = ExtResource("2_gcttg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1113967364]
+shape = SubResource("RectangleShape2D_qe256")

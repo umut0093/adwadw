@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://omfihyr4joa2"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_x8fbi"]
+friction = 0.0
+bounce = 1.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_41u45"]
+radius = 60.0
+
+[sub_resource type="SceneReplicationConfig" id="SceneReplicationConfig_0wd17"]
+properties/0/path = NodePath(".:position")
+properties/0/spawn = true
+properties/0/replication_mode = 1
+properties/1/path = NodePath(".:linear_velocity")
+properties/1/spawn = true
+properties/1/replication_mode = 1
+properties/2/path = NodePath(".:freeze")
+properties/2/spawn = true
+properties/2/replication_mode = 1
+properties/3/path = NodePath(".:rotation")
+properties/3/spawn = true
+properties/3/replication_mode = 1
+
+[node name="Ball" type="RigidBody2D" unique_id=1083686789]
+collision_layer = 2
+collision_mask = 3
+mass = 0.74
+physics_material_override = SubResource("PhysicsMaterial_x8fbi")
+gravity_scale = 0.0
+can_sleep = false
+lock_rotation = true
+linear_velocity = Vector2(500, 200)
+linear_damp_mode = 1
+angular_damp_mode = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1237229516]
+shape = SubResource("CircleShape2D_41u45")
+
+[node name="MultiplayerSynchronizer" type="MultiplayerSynchronizer" parent="." unique_id=2030271626]
+replication_config = SubResource("SceneReplicationConfig_0wd17")

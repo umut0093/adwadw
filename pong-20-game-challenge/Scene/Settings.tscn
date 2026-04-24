@@ -1,0 +1,569 @@
+[gd_scene format=3 uid="uid://b2yqbb0dbu8sm"]
+
+[ext_resource type="Script" uid="uid://cwh6io46cfrrs" path="res://Scripts/settings.gd" id="1_oceh2"]
+[ext_resource type="Script" uid="uid://7jinkq08t0vr" path="res://Scripts/bot_difficulty.gd" id="2_18x2j"]
+[ext_resource type="Texture2D" uid="uid://dwgys67ih61cd" path="res://assets/GreenCube.png" id="3_exe8x"]
+[ext_resource type="Script" uid="uid://bhn0a2fh2ra7e" path="res://Scripts/screen.gd" id="4_60hjb"]
+[ext_resource type="Texture2D" uid="uid://ctll2h55je3g8" path="res://assets/MediumCube.png" id="4_kmiif"]
+[ext_resource type="Texture2D" uid="uid://0560carous5n" path="res://assets/background1.png" id="4_s8o1i"]
+[ext_resource type="Texture2D" uid="uid://cb2hkibfn55w6" path="res://assets/AngryCube.png" id="5_rootd"]
+[ext_resource type="Texture2D" uid="uid://b3i3wwe0l6dax" path="res://assets/NightmareCube.png" id="6_yb200"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_18x2j"]
+bg_color = Color(0.4862745, 0.9882353, 0, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 5
+border_color = Color(0.4862745, 0.9882353, 0, 1)
+border_blend = true
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_s8o1i"]
+bg_color = Color(0.4862745, 0.9882353, 0, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 5
+border_color = Color(0.4862745, 0.9882353, 0, 1)
+border_blend = true
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_60hjb"]
+bg_color = Color(0.4862745, 0.9882353, 0, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 5
+border_color = Color(0.4862745, 0.9882353, 0, 1)
+border_blend = true
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_txe7m"]
+bg_color = Color(0.9411765, 0.5019608, 0, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 5
+border_color = Color(0.9411765, 0.5019608, 0, 1)
+border_blend = true
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xmii5"]
+bg_color = Color(0.9411765, 0.5019608, 0, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 5
+border_color = Color(0.9411765, 0.5019608, 0, 1)
+border_blend = true
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_exe8x"]
+bg_color = Color(0.9411765, 0.5019608, 0, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 5
+border_color = Color(0.9411765, 0.5019608, 0, 1)
+border_blend = true
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kmiif"]
+bg_color = Color(0.93333334, 0.29411766, 0.16862746, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 5
+border_color = Color(0.93333334, 0.29411766, 0.16862746, 1)
+border_blend = true
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rootd"]
+bg_color = Color(0.93333334, 0.29411766, 0.16862746, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 5
+border_color = Color(0.93333334, 0.29411766, 0.16862746, 1)
+border_blend = true
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yb200"]
+bg_color = Color(0.93333334, 0.29411766, 0.16862746, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 5
+border_color = Color(0.93333334, 0.29411766, 0.16862746, 1)
+border_blend = true
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5rujj"]
+bg_color = Color(0.35686275, 0.19607843, 0.5647059, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 5
+border_color = Color(0.35686275, 0.19607843, 0.5647059, 1)
+border_blend = true
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vtlps"]
+bg_color = Color(0.35686275, 0.19607843, 0.5647059, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 5
+border_color = Color(0.35686275, 0.19607843, 0.5647059, 1)
+border_blend = true
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3s6lp"]
+bg_color = Color(0.35686275, 0.19607843, 0.5647059, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 5
+border_color = Color(0.35686275, 0.19607843, 0.5647059, 1)
+border_blend = true
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dv85a"]
+bg_color = Color(0.4862745, 0.9882353, 0, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_apuws"]
+bg_color = Color(0.9411765, 0.5019608, 0, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jom2g"]
+bg_color = Color(0.93333334, 0.29411766, 0.16862746, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7yviu"]
+bg_color = Color(0.35686275, 0.19607843, 0.5647059, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[node name="Control" type="Control" unique_id=1881521983]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_oceh2")
+metadata/_edit_use_anchors_ = true
+
+[node name="Bot Difficulty" type="Control" parent="." unique_id=90811792]
+anchors_preset = 0
+anchor_right = 0.034722224
+anchor_bottom = 0.061728396
+script = ExtResource("2_18x2j")
+metadata/_edit_use_anchors_ = true
+
+[node name="MarginContainer" type="MarginContainer" parent="Bot Difficulty" unique_id=1408110009]
+layout_mode = 0
+anchor_left = 0.6
+anchor_top = 2.4
+anchor_right = 5.0
+anchor_bottom = 8.875
+metadata/_edit_use_anchors_ = true
+
+[node name="SelectDifficultyContainer" type="VBoxContainer" parent="Bot Difficulty/MarginContainer" unique_id=1244011711]
+layout_mode = 2
+theme_override_constants/separation = 22
+
+[node name="EasyButton" type="Button" parent="Bot Difficulty/MarginContainer/SelectDifficultyContainer" unique_id=42441552]
+custom_minimum_size = Vector2(100, 40)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_18x2j")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_s8o1i")
+theme_override_styles/hover = SubResource("StyleBoxFlat_60hjb")
+text = "Easy"
+
+[node name="MediumButton" type="Button" parent="Bot Difficulty/MarginContainer/SelectDifficultyContainer" unique_id=1204389670]
+custom_minimum_size = Vector2(100, 40)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_txe7m")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xmii5")
+theme_override_styles/hover = SubResource("StyleBoxFlat_exe8x")
+text = "Medium"
+
+[node name="HardButton" type="Button" parent="Bot Difficulty/MarginContainer/SelectDifficultyContainer" unique_id=709049578]
+custom_minimum_size = Vector2(100, 40)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_kmiif")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_rootd")
+theme_override_styles/hover = SubResource("StyleBoxFlat_yb200")
+text = "Hard"
+
+[node name="NightmareButton" type="Button" parent="Bot Difficulty/MarginContainer/SelectDifficultyContainer" unique_id=2018110241]
+custom_minimum_size = Vector2(100, 40)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_5rujj")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_vtlps")
+theme_override_styles/hover = SubResource("StyleBoxFlat_3s6lp")
+text = "Nightmare"
+
+[node name="Control" type="Control" parent="Bot Difficulty" unique_id=1001376991]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Easy" type="Control" parent="Bot Difficulty/Control" unique_id=662604032]
+visible = false
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+metadata/_edit_use_anchors_ = true
+
+[node name="EasyBoxContainer" type="VBoxContainer" parent="Bot Difficulty/Control/Easy" unique_id=1405944857]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 23.6
+anchor_top = 4.4
+anchor_right = 27.2
+anchor_bottom = 11.075
+metadata/_edit_use_anchors_ = true
+
+[node name="EasyTextureRect" type="TextureRect" parent="Bot Difficulty/Control/Easy/EasyBoxContainer" unique_id=1132276952]
+layout_mode = 2
+texture = ExtResource("3_exe8x")
+expand_mode = 5
+
+[node name="EasyRichTextLabel" type="RichTextLabel" parent="Bot Difficulty/Control/Easy/EasyBoxContainer" unique_id=1159578104]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+text = "This is Easy Mode with 300 speed and 300 ms reaction time"
+
+[node name="EasySelectButton" type="Button" parent="Bot Difficulty/Control/Easy/EasyBoxContainer" unique_id=1581638239]
+layout_mode = 2
+text = "Select"
+
+[node name="PanelContainer" type="PanelContainer" parent="Bot Difficulty/Control/Easy" unique_id=1305333543]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 23.6
+anchor_top = 3.2
+anchor_right = 27.2
+anchor_bottom = 4.2
+theme_override_styles/panel = SubResource("StyleBoxFlat_dv85a")
+metadata/_edit_use_anchors_ = true
+
+[node name="EasyDifficultyTextLabel" type="RichTextLabel" parent="Bot Difficulty/Control/Easy/PanelContainer" unique_id=1720571019]
+layout_mode = 2
+bbcode_enabled = true
+text = "[color=black]Easy[/color]"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Medium" type="Control" parent="Bot Difficulty/Control" unique_id=1639376601]
+visible = false
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+metadata/_edit_use_anchors_ = true
+
+[node name="MediumBoxContainer" type="VBoxContainer" parent="Bot Difficulty/Control/Medium" unique_id=1506033249]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 23.6
+anchor_top = 4.4
+anchor_right = 27.2
+anchor_bottom = 11.075
+metadata/_edit_use_anchors_ = true
+
+[node name="MediumTextureRect" type="TextureRect" parent="Bot Difficulty/Control/Medium/MediumBoxContainer" unique_id=409058461]
+layout_mode = 2
+texture = ExtResource("4_kmiif")
+expand_mode = 5
+
+[node name="MediumRichTextLabel" type="RichTextLabel" parent="Bot Difficulty/Control/Medium/MediumBoxContainer" unique_id=909409513]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+text = "This is Medium Mode with 400 speed and 250 ms reaction time"
+
+[node name="MediumSelectButton" type="Button" parent="Bot Difficulty/Control/Medium/MediumBoxContainer" unique_id=790466417]
+layout_mode = 2
+text = "Select"
+
+[node name="PanelContainer" type="PanelContainer" parent="Bot Difficulty/Control/Medium" unique_id=1870124581]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 23.6
+anchor_top = 3.2
+anchor_right = 27.2
+anchor_bottom = 4.2
+theme_override_styles/panel = SubResource("StyleBoxFlat_apuws")
+metadata/_edit_use_anchors_ = true
+
+[node name="MediumDifficultyTextLabel" type="RichTextLabel" parent="Bot Difficulty/Control/Medium/PanelContainer" unique_id=1641007638]
+layout_mode = 2
+bbcode_enabled = true
+text = "[color=black]Medium[/color]"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Hard" type="Control" parent="Bot Difficulty/Control" unique_id=1909246205]
+visible = false
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+metadata/_edit_use_anchors_ = true
+
+[node name="HardBoxContainer" type="VBoxContainer" parent="Bot Difficulty/Control/Hard" unique_id=1805904384]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 23.6
+anchor_top = 4.4
+anchor_right = 27.2
+anchor_bottom = 11.075
+metadata/_edit_use_anchors_ = true
+
+[node name="HardTextureRect" type="TextureRect" parent="Bot Difficulty/Control/Hard/HardBoxContainer" unique_id=286424871]
+layout_mode = 2
+texture = ExtResource("5_rootd")
+expand_mode = 5
+
+[node name="HardRichTextLabel" type="RichTextLabel" parent="Bot Difficulty/Control/Hard/HardBoxContainer" unique_id=1360128341]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+text = "This is Hard Mode with 500 speed and 200 ms reaction time"
+
+[node name="HardSelectButton" type="Button" parent="Bot Difficulty/Control/Hard/HardBoxContainer" unique_id=1163312651]
+layout_mode = 2
+text = "Select"
+
+[node name="PanelContainer" type="PanelContainer" parent="Bot Difficulty/Control/Hard" unique_id=1543259392]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 23.6
+anchor_top = 3.2
+anchor_right = 27.2
+anchor_bottom = 4.2
+theme_override_styles/panel = SubResource("StyleBoxFlat_jom2g")
+metadata/_edit_use_anchors_ = true
+
+[node name="HardDifficultyTextLabel" type="RichTextLabel" parent="Bot Difficulty/Control/Hard/PanelContainer" unique_id=1043743050]
+layout_mode = 2
+text = "Hard"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Nightmare" type="Control" parent="Bot Difficulty/Control" unique_id=1720894695]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+metadata/_edit_use_anchors_ = true
+
+[node name="NightmareBoxContainer" type="VBoxContainer" parent="Bot Difficulty/Control/Nightmare" unique_id=1463768761]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 23.6
+anchor_top = 4.4
+anchor_right = 27.2
+anchor_bottom = 11.075
+metadata/_edit_use_anchors_ = true
+
+[node name="NightmareTextureRect" type="TextureRect" parent="Bot Difficulty/Control/Nightmare/NightmareBoxContainer" unique_id=837940319]
+layout_mode = 2
+texture = ExtResource("6_yb200")
+expand_mode = 5
+
+[node name="NightmareRichTextLabel" type="RichTextLabel" parent="Bot Difficulty/Control/Nightmare/NightmareBoxContainer" unique_id=1214474771]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+text = "This is Nightmare Mode with 600 speed and 180 ms reaction time"
+
+[node name="NightmareSelectButton" type="Button" parent="Bot Difficulty/Control/Nightmare/NightmareBoxContainer" unique_id=818546740]
+layout_mode = 2
+text = "Select"
+
+[node name="PanelContainer" type="PanelContainer" parent="Bot Difficulty/Control/Nightmare" unique_id=1696046163]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 23.6
+anchor_top = 3.2
+anchor_right = 27.2
+anchor_bottom = 4.2
+theme_override_styles/panel = SubResource("StyleBoxFlat_7yviu")
+metadata/_edit_use_anchors_ = true
+
+[node name="NightmareDifficultyTextLabel" type="RichTextLabel" parent="Bot Difficulty/Control/Nightmare/PanelContainer" unique_id=964485230]
+layout_mode = 2
+bbcode_enabled = true
+text = "Nightmare"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Screen" type="Control" parent="." unique_id=1279783714]
+layout_mode = 1
+anchor_right = 0.034722224
+anchor_bottom = 0.061728396
+script = ExtResource("4_60hjb")
+
+[node name="ScreenPanel" type="Panel" parent="Screen" unique_id=201622859]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 7.9
+anchor_top = 4.0
+anchor_right = 20.9
+anchor_bottom = 12.85
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="FullScreenButton" type="CheckButton" parent="Screen/ScreenPanel" unique_id=1861305458]
+layout_mode = 0
+anchor_left = 0.2923077
+anchor_top = 0.16384181
+anchor_right = 0.7076923
+anchor_bottom = 0.28248587
+text = "Full Screen"
+metadata/_edit_use_anchors_ = true
+
+[node name="ScaleOptionButton" type="OptionButton" parent="Screen/ScreenPanel" unique_id=1721511055]
+layout_mode = 0
+anchor_left = 0.2769231
+anchor_top = 0.29943502
+anchor_right = 0.72307694
+anchor_bottom = 0.44067797
+selected = 0
+item_count = 4
+popup/item_0/text = "100%"
+popup/item_0/id = 0
+popup/item_1/text = "75%"
+popup/item_1/id = 1
+popup/item_2/text = "50%"
+popup/item_2/id = 2
+popup/item_3/text = "25%"
+popup/item_3/id = 3
+metadata/_edit_use_anchors_ = true
+
+[node name="SettingsBoxContainer" type="VBoxContainer" parent="." unique_id=345413611]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.375
+anchor_top = 0.108024694
+anchor_right = 0.6250001
+anchor_bottom = 0.30555555
+offset_bottom = -44.0
+grow_horizontal = 0
+metadata/_edit_use_anchors_ = true
+
+[node name="BotDifficultyButton" type="Button" parent="SettingsBoxContainer" unique_id=1080613870]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+text = "Bot Difficulty"
+
+[node name="ScreenButton" type="Button" parent="SettingsBoxContainer" unique_id=1165671979]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+text = "Screen"
+
+[node name="ResetScoreButton" type="Button" parent="SettingsBoxContainer" unique_id=902091568]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+text = "Reset Score"
+
+[node name="BackButton" type="Button" parent="." unique_id=134266892]
+layout_mode = 0
+anchor_top = 0.91358024
+anchor_right = 0.083333336
+anchor_bottom = 0.9876543
+text = "Back"
+metadata/_edit_use_anchors_ = true
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1777236391]
+layer = -1
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=423111912]
+show_behind_parent = true
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("4_s8o1i")
+metadata/_edit_lock_ = true
+
+[connection signal="pressed" from="Bot Difficulty/MarginContainer/SelectDifficultyContainer/EasyButton" to="Bot Difficulty" method="_on_easy_button_pressed"]
+[connection signal="pressed" from="Bot Difficulty/MarginContainer/SelectDifficultyContainer/MediumButton" to="Bot Difficulty" method="_on_medium_button_pressed"]
+[connection signal="pressed" from="Bot Difficulty/MarginContainer/SelectDifficultyContainer/HardButton" to="Bot Difficulty" method="_on_hard_button_pressed"]
+[connection signal="pressed" from="Bot Difficulty/MarginContainer/SelectDifficultyContainer/NightmareButton" to="Bot Difficulty" method="_on_nightmare_button_pressed"]
+[connection signal="pressed" from="Bot Difficulty/Control/Easy/EasyBoxContainer/EasySelectButton" to="Bot Difficulty" method="_on_easy_select_button_pressed"]
+[connection signal="pressed" from="Bot Difficulty/Control/Medium/MediumBoxContainer/MediumSelectButton" to="Bot Difficulty" method="_on_medium_select_button_pressed"]
+[connection signal="pressed" from="Bot Difficulty/Control/Hard/HardBoxContainer/HardSelectButton" to="Bot Difficulty" method="_on_hard_select_button_pressed"]
+[connection signal="pressed" from="Bot Difficulty/Control/Nightmare/NightmareBoxContainer/NightmareSelectButton" to="Bot Difficulty" method="_on_nightmare_select_button_pressed"]
+[connection signal="toggled" from="Screen/ScreenPanel/FullScreenButton" to="Screen" method="_on_full_screen_button_toggled"]
+[connection signal="item_selected" from="Screen/ScreenPanel/ScaleOptionButton" to="Screen" method="_on_scale_option_button_item_selected"]
+[connection signal="pressed" from="SettingsBoxContainer/BotDifficultyButton" to="." method="_on_bot_difficulty_button_pressed"]
+[connection signal="pressed" from="SettingsBoxContainer/ScreenButton" to="." method="_on_screen_button_pressed"]
+[connection signal="pressed" from="SettingsBoxContainer/ResetScoreButton" to="." method="_on_reset_score_button_pressed"]
+[connection signal="pressed" from="BackButton" to="." method="_on_back_button_pressed"]

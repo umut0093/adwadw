@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://c0nc8x2f1wh3p"]
+
+[ext_resource type="Script" uid="uid://bn5kfxq3bijyk" path="res://Player/player.gd" id="1_q3lat"]
+[ext_resource type="Texture2D" uid="uid://dwgys67ih61cd" path="res://assets/GreenCube.png" id="2_q3lat"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_q3lat"]
+size = Vector2(129, 129)
+
+[sub_resource type="SceneReplicationConfig" id="SceneReplicationConfig_q3lat"]
+properties/0/path = NodePath(".:goal_velocity")
+properties/0/spawn = true
+properties/0/replication_mode = 1
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1557587351]
+motion_mode = 1
+script = ExtResource("1_q3lat")
+speed = 400
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1173738313]
+shape = SubResource("RectangleShape2D_q3lat")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1570199605]
+position = Vector2(1.9073486e-06, 1.4305115e-06)
+scale = Vector2(0.31295845, 0.34408605)
+texture = ExtResource("2_q3lat")
+
+[node name="MultiplayerSynchronizer" type="MultiplayerSynchronizer" parent="." unique_id=1767360430]
+replication_config = SubResource("SceneReplicationConfig_q3lat")

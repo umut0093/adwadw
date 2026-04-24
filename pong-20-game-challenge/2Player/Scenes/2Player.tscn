@@ -1,0 +1,224 @@
+[gd_scene format=3 uid="uid://dgfj621v4d6yx"]
+
+[ext_resource type="Script" uid="uid://dyyv7ew7o8h8k" path="res://2Player/Scripts/2_player.gd" id="1_477jl"]
+[ext_resource type="PackedScene" uid="uid://omfihyr4joa2" path="res://Scene/ball.tscn" id="2_477jl"]
+[ext_resource type="Script" uid="uid://bhj1f7j14ouxg" path="res://Scripts/goal.gd" id="2_cl0qa"]
+[ext_resource type="Script" uid="uid://c5tbvh6j1pn2g" path="res://ball/ball.gd" id="3_2o3ip"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rosou"]
+size = Vector2(24, 599)
+
+[sub_resource type="Theme" id="Theme_kkg2k"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_fim6w"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wgdx5"]
+size = Vector2(1500, 200)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kn7nc"]
+size = Vector2(1500, 200)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8nx5s"]
+size = Vector2(1000, 300)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_m3ft5"]
+size = Vector2(1000, 300)
+
+[node name="Node2D" type="Node2D" unique_id=1673498090]
+script = ExtResource("1_477jl")
+
+[node name="Player1Goal" type="Area2D" parent="." unique_id=1266394403 node_paths=PackedStringArray("score_label")]
+collision_mask = 2
+script = ExtResource("2_cl0qa")
+score_label = NodePath("../CanvasLayer/ScoreLabel")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player1Goal" unique_id=913856404]
+position = Vector2(37.805, 324)
+shape = SubResource("RectangleShape2D_rosou")
+
+[node name="Player2Goal" type="Area2D" parent="." unique_id=383827334 node_paths=PackedStringArray("score_label")]
+position = Vector2(1077, 0)
+collision_mask = 3
+script = ExtResource("2_cl0qa")
+player_goal_index = 2
+score_label = NodePath("../CanvasLayer/ScoreLabel2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player2Goal" unique_id=1206028300]
+position = Vector2(37.805, 324)
+shape = SubResource("RectangleShape2D_rosou")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1683673651]
+
+[node name="VelocitySpeedRichTextLabel" type="RichTextLabel" parent="CanvasLayer" unique_id=741441324]
+anchors_preset = -1
+anchor_left = 0.22222222
+anchor_top = 0.09876543
+anchor_right = 0.35416666
+anchor_bottom = 0.16049382
+bbcode_enabled = true
+text = "Velocity"
+metadata/_edit_use_anchors_ = true
+
+[node name="ScoreLabel" type="RichTextLabel" parent="CanvasLayer" unique_id=267307786]
+anchors_preset = -1
+anchor_left = 0.11111111
+anchor_top = 0.11111111
+anchor_right = 0.2986111
+anchor_bottom = 0.17283951
+text = "Score"
+metadata/_edit_use_anchors_ = true
+
+[node name="ScoreLabel2" type="RichTextLabel" parent="CanvasLayer" unique_id=16290838]
+anchors_preset = -1
+anchor_left = 0.7013889
+anchor_top = 0.11111111
+anchor_right = 0.8888889
+anchor_bottom = 0.17283951
+text = "Score"
+metadata/_edit_use_anchors_ = true
+
+[node name="StartColorRect" type="ColorRect" parent="CanvasLayer" unique_id=714334160]
+anchors_preset = -1
+anchor_left = 0.2829861
+anchor_top = 0.2685185
+anchor_right = 0.7170139
+anchor_bottom = 0.7314815
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_kkg2k")
+color = Color(0, 1, 1, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer/StartColorRect" unique_id=579432712]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.28666666
+anchor_right = 1.0
+anchor_bottom = 0.64
+grow_horizontal = 2
+theme_override_colors/default_color = Color(1, 0.0627451, 1, 1)
+theme_override_font_sizes/normal_font_size = 38
+text = "PRESS MOUSE BUTTON 1 OR SPACE BAR"
+scroll_active = false
+horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="HideButton" type="Button" parent="CanvasLayer" unique_id=1380892651]
+anchors_preset = -1
+anchor_left = 0.8541667
+anchor_top = 0.9382716
+anchor_right = 0.9513889
+anchor_bottom = 0.9876543
+toggle_mode = true
+metadata/_edit_use_anchors_ = true
+
+[node name="ResetBallButton" type="Button" parent="CanvasLayer" unique_id=418314615]
+anchors_preset = -1
+anchor_left = 0.7222222
+anchor_top = 0.9382716
+anchor_right = 0.8194444
+anchor_bottom = 0.9876543
+toggle_mode = true
+text = "Reset ball"
+metadata/_edit_use_anchors_ = true
+
+[node name="Walls" type="Node" parent="." unique_id=1987952122]
+
+[node name="Wall1" type="StaticBody2D" parent="Walls" unique_id=686418844]
+material = SubResource("CanvasItemMaterial_fim6w")
+position = Vector2(0, -640)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Walls/Wall1" unique_id=1700963078]
+position = Vector2(576, 564)
+shape = SubResource("RectangleShape2D_wgdx5")
+
+[node name="ColorRect" type="ColorRect" parent="Walls/Wall1" unique_id=2123027535]
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = -24.0
+offset_top = 616.0
+offset_right = 1176.0
+offset_bottom = 664.0
+grow_vertical = 2
+color = Color(0.67616373, 0.85687065, 0.3994692, 1)
+
+[node name="Wall2" type="StaticBody2D" parent="Walls" unique_id=1597133152]
+material = SubResource("CanvasItemMaterial_fim6w")
+position = Vector2(0, 8)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Walls/Wall2" unique_id=1392479466]
+position = Vector2(576, 732)
+shape = SubResource("RectangleShape2D_kn7nc")
+
+[node name="ColorRect" type="ColorRect" parent="Walls/Wall2" unique_id=1930827781]
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = -24.0
+offset_top = 616.0
+offset_right = 1176.0
+offset_bottom = 664.0
+grow_vertical = 2
+color = Color(0.67616373, 0.85687065, 0.3994692, 1)
+
+[node name="Wall3" type="StaticBody2D" parent="Walls" unique_id=365181198]
+material = SubResource("CanvasItemMaterial_fim6w")
+position = Vector2(1176, -24)
+rotation = 1.5707964
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Walls/Wall3" unique_id=1425610204]
+position = Vector2(356, -104)
+shape = SubResource("RectangleShape2D_8nx5s")
+
+[node name="ColorRect" type="ColorRect" parent="Walls/Wall3" unique_id=806647807]
+offset_right = 696.0
+offset_bottom = 48.0
+color = Color(0.8731571, 0.74558824, 0.79818535, 1)
+
+[node name="Wall4" type="StaticBody2D" parent="Walls" unique_id=26580040]
+material = SubResource("CanvasItemMaterial_fim6w")
+position = Vector2(24, -24)
+rotation = 1.5707964
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Walls/Wall4" unique_id=303853686]
+position = Vector2(348, 155.99998)
+shape = SubResource("RectangleShape2D_m3ft5")
+
+[node name="ColorRect" type="ColorRect" parent="Walls/Wall4" unique_id=1488401001]
+offset_right = 696.0
+offset_bottom = 48.0
+color = Color(0.8745098, 0.74509805, 0.8, 1)
+
+[node name="SpawnPositions" type="Node2D" parent="." unique_id=17767547]
+
+[node name="0" type="Node2D" parent="SpawnPositions" unique_id=1469951584 groups=["PlayerSpawns"]]
+position = Vector2(80, 324)
+
+[node name="1" type="Node2D" parent="SpawnPositions" unique_id=837874334 groups=["PlayerSpawns"]]
+position = Vector2(1072, 324)
+
+[node name="2" type="Node2D" parent="SpawnPositions" unique_id=553252075 groups=["PlayerSpawns"]]
+position = Vector2(1077, 128)
+
+[node name="3" type="Node2D" parent="SpawnPositions" unique_id=489299819 groups=["PlayerSpawns"]]
+position = Vector2(80, 128)
+
+[node name="4" type="Node2D" parent="SpawnPositions" unique_id=1776445443 groups=["PlayerSpawns"]]
+position = Vector2(80, 512)
+
+[node name="5" type="Node2D" parent="SpawnPositions" unique_id=1740834741 groups=["PlayerSpawns"]]
+position = Vector2(1072, 512)
+
+[node name="Ball" parent="." unique_id=1083686789 node_paths=PackedStringArray("velocity_label", "start_button", "start_overlay", "start_text", "reset_ball_button", "hide_button") instance=ExtResource("2_477jl")]
+position = Vector2(576, 324)
+script = ExtResource("3_2o3ip")
+velocity_label = NodePath("../CanvasLayer/VelocitySpeedRichTextLabel")
+start_button = NodePath("../CanvasLayer/HideButton")
+start_overlay = NodePath("../CanvasLayer/StartColorRect")
+start_text = NodePath("../CanvasLayer/StartColorRect/RichTextLabel")
+reset_ball_button = NodePath("../CanvasLayer/ResetBallButton")
+hide_button = NodePath("../CanvasLayer/HideButton")
+
+[node name="BallSpawn" type="Marker2D" parent="." unique_id=148331543]
+position = Vector2(576, 324)

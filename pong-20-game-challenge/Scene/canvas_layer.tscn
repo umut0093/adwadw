@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://3qx4nvq5drvu"]
+
+[ext_resource type="PackedScene" uid="uid://bvq2gk1rv0o86" path="res://Scene/startscreen.tscn" id="1_ml06h"]
+[ext_resource type="Script" uid="uid://bf0nfvwd34wrm" path="res://Scripts/canvas_layer.gd" id="1_vcvjm"]
+
+[sub_resource type="Theme" id="Theme_kkg2k"]
+
+[sub_resource type="SceneReplicationConfig" id="SceneReplicationConfig_vcvjm"]
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=742155699]
+script = ExtResource("1_vcvjm")
+
+[node name="VelocitySpeedRichTextLabel" type="RichTextLabel" parent="." unique_id=164515596]
+offset_left = 256.0
+offset_top = 64.0
+offset_right = 408.0
+offset_bottom = 104.0
+bbcode_enabled = true
+text = "Velocity"
+metadata/_edit_use_anchors_ = true
+
+[node name="ScoreLabel" type="RichTextLabel" parent="." unique_id=1944888489]
+offset_left = 128.0
+offset_top = 72.0
+offset_right = 344.0
+offset_bottom = 112.0
+text = "Score"
+metadata/_edit_use_anchors_ = true
+
+[node name="ScoreLabel2" type="RichTextLabel" parent="." unique_id=211602075]
+offset_left = 808.0
+offset_top = 72.0
+offset_right = 1024.0
+offset_bottom = 112.0
+text = "Score"
+metadata/_edit_use_anchors_ = true
+
+[node name="StartColorRect" parent="." unique_id=714334160 instance=ExtResource("1_ml06h")]
+anchors_preset = 0
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 326.0
+offset_top = 174.0
+offset_right = 826.0
+offset_bottom = 474.0
+theme = SubResource("Theme_kkg2k")
+
+[node name="RichTextLabel" parent="StartColorRect" index="0" unique_id=579432712]
+anchors_preset = -1
+anchor_top = 0.28666666
+anchor_bottom = 0.64
+offset_bottom = 0.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button" type="Button" parent="." unique_id=825146247]
+offset_left = 984.0
+offset_top = 608.0
+offset_right = 1096.0
+offset_bottom = 640.0
+toggle_mode = true
+metadata/_edit_use_anchors_ = true
+
+[node name="Button2" type="Button" parent="." unique_id=2041651423]
+offset_left = 832.0
+offset_top = 608.0
+offset_right = 944.0
+offset_bottom = 640.0
+toggle_mode = true
+text = "Reset ball"
+metadata/_edit_use_anchors_ = true
+
+[node name="MultiplayerSynchronizer" type="MultiplayerSynchronizer" parent="." unique_id=514310872]
+replication_config = SubResource("SceneReplicationConfig_vcvjm")
+
+[editable path="StartColorRect"]
